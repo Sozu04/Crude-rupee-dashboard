@@ -1,0 +1,2 @@
+# Preserve the exact bytes covered by the frozen source manifest.
+data/raw/** -text

@@ -1,0 +1,13 @@
+{
+  "retrieved_ist": "2026-12-25T10:28:53+05:30",
+  "commodity_fx_ist": "2026-12-24T15:18:55+05:30",
+  "nse_ist": "2026-12-25T10:28:53+05:30",
+  "references_ist": "2026-12-25",
+  "urls": {
+    "brent.csv": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
+    "fx.html": "https://www.federalreserve.gov/releases/h10/hist/dat00_in.htm",
+    "nse_reports.zip": "https://www.niftyindices.com/reports/daily-reports",
+    "nse_sessions.csv": "https://www.niftyindices.com/reports/daily-reports"
+  },
+  "nse_coverage": "All available close reports from 2016-04-01 to 2026-12-24. See nse_sessions.csv for original file URLs and SHA-256 values."
+}

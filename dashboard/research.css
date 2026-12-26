@@ -1,0 +1,158 @@
+.study-overview {
+    container-type: inline-size;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    background: #101e2b;
+    color: #edf4f9;
+    font-variant-numeric: tabular-nums;
+    border-radius: 14px;
+    padding: clamp(16px, 2vw, 28px);
+}
+.study-overview .study-label {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    color: #8ee1d2;
+    font-size: 12px;
+    letter-spacing: 1.4px;
+    font-weight: 650;
+    text-transform: uppercase;
+}
+.study-label span + span {font-weight: 500; color: #c5d6e4}
+.study-overview h1 {
+    color: #f4f9ff;
+    padding: 0;
+    margin: 10px 0 8px;
+    font-size: clamp(23px, 2.25vw, 34px);
+    line-height: 1.2;
+    font-weight: 650;
+    text-wrap: balance;
+}
+.study-intro, .link-description {font-size: 14px; line-height: 1.45; color: #c5d6e4}
+.study-intro + .study-intro {margin-top: 9px}
+.study-intro b {color: #edf4f9}
+.link-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    background: #344958;
+    border: 1px solid #344958;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px 0 16px;
+}
+.link-card {padding: 16px; background: #162938; --link-color: #d6e2ed}
+.link-card.negative {--link-color: #ff8993}
+.link-card.positive {--link-color: #73dfca}
+.link-card.lead {background: #183441; box-shadow: inset 0 3px #61d2ba}
+.link-heading, .link-stat {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+.link-heading {font-size: 12px; text-transform: uppercase; letter-spacing: .35px; font-weight: 650}
+.link-badge {
+    font-size: 10px;
+    color: #c2d6e6;
+    padding: 3px 7px;
+    border-radius: 4px;
+    background: #2a3f51;
+}
+.lead .link-badge {color: #93f1db; background: #1a534f}
+.link-stat {margin-top: 10px; font-size: 12px; color: #c1d2de}
+.link-stat strong {font-size: clamp(26px, 2.1vw, 32px); line-height: 1.25; font-weight: 650; color: var(--link-color)}
+.link-scale {position: relative; height: 4px; border-radius: 2px; background: #385064; margin: 11px 0 13px}
+.link-scale::after {content: ""; position: absolute; left: 50%; top: -3px; height: 10px; width: 1px; background: #b1c4d3}
+.link-scale span {position: absolute; left: 50%; height: 100%; background: var(--link-color)}
+.negative .link-scale span {left: auto; right: 50%}
+.study-risk {color: #dfebf3; font-size: 15px; line-height: 1.5}
+.study-risk strong {color: #ffda91; margin-right: 12px}
+.study-risk b {color: #fff}
+@container (max-width: 1020px) {
+    .link-grid {grid-template-columns: repeat(2, minmax(0, 1fr))}
+}
+@container (max-width: 530px) {
+    .study-overview .study-label {flex-direction: column; font-size: 11px}
+    .link-grid {grid-template-columns: minmax(0, 1fr)}
+    .study-risk strong {display: block}
+}
+:is(.st-key-stresspanel, .st-key-methodguide) {
+    background: #101e2b;
+    border-radius: 14px;
+    padding: clamp(14px, 2vw, 26px);
+    color: #edf4f9;
+    font-variant-numeric: tabular-nums;
+}
+:is(.st-key-stresspanel, .st-key-methodguide) h3 {
+    color: #f4f9ff;
+    font-size: clamp(20px, 2vw, 26px);
+    line-height: 1.25;
+    margin: 0;
+    padding: 0 0 14px;
+    border-bottom: 1px solid #33495b;
+}
+.study-callout {
+    margin-top: 16px;
+    background: #192f3f;
+    padding: 13px 16px;
+    border-left: 3px solid #5bd0bb;
+    border-radius: 0 6px 6px 0;
+    color: #dbe8f1;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.study-callout strong {color: #88e3d1}
+.study-callout.caution {border-color: #e7bb69}
+.study-callout.caution strong {color: #ffda91}
+.st-key-stresspanel [data-testid="stWidgetLabel"] p {color: #d5e5f0}
+.st-key-stresspanel [data-baseweb="select"] > div {
+    background: #192f3f;
+    border-color: #3d5669;
+    color: #eef6fb;
+}
+.st-key-stresspanel [data-baseweb="select"] svg {fill: #cbdeea}
+.st-key-stresspanel [data-baseweb="select"]:has(input:disabled) {opacity: 0.5}
+.stress-result {
+    background: #152838;
+    border: 1px solid #324b60;
+    padding: 18px 22px;
+    border-radius: 10px;
+    color: #e4eff7;
+    font-size: 15px;
+    line-height: 1.45;
+}
+.stress-label {font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #bdd4e5}
+.stress-value {font-size: clamp(29px, 3vw, 40px); font-weight: 650; line-height: 1.35}
+.stress-small {font-size: 14px; color: #bfd1de; line-height: 1.5}
+.stress-row, .stress-fit {padding-top: 10px; margin-top: 10px; border-top: 1px solid #324b60}
+.stress-row {display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between}
+.st-key-methodguide [data-testid="stExpander"] details {
+    background: #142737;
+    border: 1px solid #364d5f;
+    border-radius: 8px;
+    color: #e1edf5;
+}
+.st-key-methodguide [data-testid="stExpander"] summary {background: #182e40; border-radius: 8px}
+.st-key-methodguide [data-testid="stExpander"] summary:hover {background: #234154}
+.st-key-methodguide [data-testid="stExpander"] :is(p, li, summary, svg) {color: #e1edf5}
+.st-key-methodguide [data-testid="stExpander"] summary p {font-weight: 600}
+.st-key-methodguide [data-testid="stExpander"] a {color: #81e1cf}
+.st-key-methodguide [data-testid="stExpander"] code {color: #a2efdd; background: #0b1b26}
+.method-counts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+    gap: 1px;
+    margin-top: 15px;
+    background: #354e60;
+    border: 1px solid #354e60;
+    border-radius: 9px;
+    overflow: hidden;
+}
+.method-counts > div {background: #142737; color: #bed0df; padding: 15px 18px; font-size: 14px}
+.method-counts span {display: block; font-weight: 600; color: #edf4f9}
+.method-counts strong {display: block; color: #8ee1d2; margin: 4px 0; font-size: clamp(23px, 2vw, 30px)}
+.method-counts > div:first-child strong {color: #ff9d9d}
+.method-counts > div:last-child strong {color: #ffda91}
