@@ -2,7 +2,7 @@
 
 ## Video Demonstration
 
-10-Minute Dashboard Presentation: [Watch Presentation](https://drive.google.com/file/d/1OYW1eA1tMya_iXxaikrctoPn7WPUa9Ri/view?usp=drive_link)
+10-Minute Dashboard Presentation: [Watch Presentation](https://drive.google.com/file/d/11RQ0hurIEMY20rWMs4jSWyZdu-aEEM-H/view?usp=sharing)
 
 **A Nifty 50 loss of at least 1% followed 17.1% of sharp rupee declines, compared with 9.6% of other observations.** A sharp rupee decline means USD/INR rose by at least 0.5%. The outcome is measured over the next interval with complete market data.
 
