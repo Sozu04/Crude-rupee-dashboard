@@ -1,1 +1,2 @@
+data/raw/** -text linguist-vendored
 *.html linguist-detectable=false
