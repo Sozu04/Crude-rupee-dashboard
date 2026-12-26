@@ -1,0 +1,20 @@
+View,Result,Tabs,Metrics,Charts
+Default view,passed,7,5,7
+Session gaps and filtered events,passed,7,5,7
+"RBI and FBIL research, NSE calendar and Nifty 500 comparison",passed,7,5,7
+Geopolitical events and robust oil interval,passed,7,5,7
+Event before and after,passed,7,5,7
+Beta heatmap,passed,7,5,7
+Weekly,passed,7,5,7
+Monthly,passed,7,5,7
+Annual,passed,7,5,7
+Brent INR / Nifty 500,passed,7,5,7
+Zero shocks,passed,7,5,7
+Oil only,passed,7,5,7
+Oil only negative move,passed,7,5,7
+Currency only,passed,7,5,7
+Currency only negative move,passed,7,5,7
+Short period,passed,7,5,1
+No event and incomplete windows,passed,7,5,4
+Custom dates,passed,7,5,7
+Incomplete date range,passed,0,5,0

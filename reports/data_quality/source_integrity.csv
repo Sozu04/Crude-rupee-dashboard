@@ -1,0 +1,8 @@
+file,url,collected_ist,bytes,sha256
+brent.csv,https://www.eia.gov/dnav/pet/hist/RBRTED.htm,2026-12-24,29641,9e8bfb8e28a0fd81ff52aec38021503c1fc16c56c3533ebf6e3fb088b2ae238a
+fx.html,https://www.federalreserve.gov/releases/h10/hist/dat00_in.htm,2026-12-24,1138327,dd9ce755dfd14d47fe31debd1e612e7fbb0eae11637d732458dc47e3e5514598
+nse_reports.zip,https://www.niftyindices.com/reports/daily-reports,2026-12-25,11986763,22c4e2f683e7cbce81be15539055cce1ff87bef05c3c891ab668f34c998c2856
+nse_sessions.csv,https://www.niftyindices.com/reports/daily-reports,2026-12-25,470772,512d4d5685730dc646dbd0c9b6d6631d066fc892790e146028b5b6056e777ce6
+references/fbil_usd.csv,https://www.fbil.org.in/wasdm/refrates/fetchfiltered?fromDate=2018-7-10&toDate=2026-12-18&authenticated=false,2026-12-25,40365,c645c01fc4db86e307e7014d38617592bfa9d69d302abd9cd4f65b56e288a098
+references/rbi_archive.csv,https://www.rbi.org.in/scripts/ReferenceRateArchive.aspx,2026-12-25,33838,8a93b4a735a1166b20b19b6d28c36e1bbe387068bbdfc906565d5182adad9b95
+references/zenodo_22228722.csv,https://zenodo.org/records/22228722/files/rbi_forex_reference_rates_wide.csv?download=1,2026-12-25,275317,aaa2ceba6f5842959d06a6e00faa0064b73514f1e4ec87cc3531ccd5d408618e

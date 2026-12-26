@@ -1,0 +1,9 @@
+Document,Check,References,Result
+docs/AI_usage.md,Local links,31,passed
+docs/analysis.md,Local links,17,passed
+docs/consolidation.md,Local links,18,passed
+docs/returns.md,Local links,8,passed
+README.md,Local links,46,passed
+reports/Presentation_notes.md,Local links,0,passed
+reports/submission.md,Local links,31,passed
+docs/data_dictionary.csv,File references,71,passed
